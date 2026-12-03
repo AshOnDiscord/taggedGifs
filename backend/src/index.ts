@@ -1,5 +1,5 @@
 import { Elysia } from "elysia";
-import cors from "@elysiajs/cors";
+import cors from "@elysia/cors";
 
 declare module "bun" {
   interface Env {
@@ -10,13 +10,7 @@ declare module "bun" {
 }
 
 const app = new Elysia()
-  .use(
-    cors({
-      origin: "*",
-      methods: ["GET", "POST", "OPTIONS"],
-      allowedHeaders: ["Content-Type", "Authorization"],
-    }),
-  )
+  .use(cors())
 
   .get("/", () => "Hello Elysia")
 
