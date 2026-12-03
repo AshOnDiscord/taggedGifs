@@ -2,7 +2,7 @@ import definePlugin from "@utils/types";
 import { UserSettingsProtoStore, RestAPI } from "@webpack/common";
 
 const OAUTH_ID = 1577385015267033249n;
-const OAUTH_URL = "https://example.com";
+const OAUTH_URL = "https://localhost:3000/auth";
 
 const auth = async () => {
   const params = new URLSearchParams({
@@ -33,6 +33,10 @@ const auth = async () => {
   });
 
   console.log("GIF_TAGGER | OAUTH RESULT", result);
+  const resultJson = result.body.location.replace(/^https:\/\//, "http://");
+  const backendFetch = await fetch(resultJson);
+  const backendResult = await backendFetch.json();
+  console.log("GIF_TAGGER | BACKEND RESULT", backendResult);
 };
 
 export default definePlugin({
