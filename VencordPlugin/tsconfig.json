@@ -1,0 +1,12 @@
+{
+  "extends": "../Vencord/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".."
+  },
+  "include": [
+    "./**/*",
+    "../Vencord/src/modules.d.ts",
+    "../Vencord/src/globals.d.ts",
+    "../Vencord/src/nativeModules.d.ts"
+  ]
+}
