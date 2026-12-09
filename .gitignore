@@ -2,3 +2,6 @@ Vencord/
 node_modules/
 node_modules
 .env
+*.db
+*.sqlite3
+*.sqlite

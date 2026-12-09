@@ -2,13 +2,13 @@ import definePlugin from "@utils/types";
 import { UserSettingsProtoStore, RestAPI } from "@webpack/common";
 
 const OAUTH_ID = 1577385015267033249n;
-const OAUTH_URL = "https://localhost:3000/auth";
+const REDIRECT_URI = "https://localhost:3000/api/auth/login";
 
 const auth = async () => {
   const params = new URLSearchParams({
     client_id: OAUTH_ID.toString(),
     response_type: "code",
-    redirect_uri: OAUTH_URL,
+    redirect_uri: REDIRECT_URI,
     scope: "identify",
     integration_type: "0",
   });

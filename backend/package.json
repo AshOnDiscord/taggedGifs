@@ -5,5 +5,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "bun run --watch src/index.ts"
   },
-  "module": "src/index.js"
+  "module": "src/index.js",
+  "dependencies": {
+    "drizzle-orm": "^1.0.0-rc.6"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^1.0.0-rc.6"
+  }
 }
